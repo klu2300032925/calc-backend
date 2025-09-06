@@ -16,7 +16,7 @@ public class ArithematicOperations {
 		
 		 
 		 
-		 return "Addition= "+(a+b);
+		 return " "+(a+b);
 	 }
 
 }
